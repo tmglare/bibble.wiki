@@ -1,1 +1,1 @@
-Welcome to the bibble wiki!
+This is the Bibble wiki!
