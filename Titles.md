@@ -1,0 +1,1 @@
+You can add or amend titles using the pages detailed below. Note that if you have multiple copies of the same title in your library, you only have to enter the title details once
