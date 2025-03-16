@@ -1,0 +1,3 @@
+Select Books->New title from the main menu
+
+Enter details as per the example below. Note that 1) if the author name does not already exists in the library records, then it will be added automatically, and 2) you can add the title to the library records without adding the existence of a library copy, but the option exists for you to add simultaneously the existence both of the title and of a library copy 
