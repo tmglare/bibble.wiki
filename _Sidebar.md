@@ -1,6 +1,8 @@
 # Contents
 [User Guide](https://github.com/tmglare/bibble/wiki/User-guide)
-1. [Customer Desk Operations](https://github.com/tmglare/bibble/wiki/Customer-Desk-Operations)
-2. [Titles](https://github.com/tmglare/bibble/wiki/Titles)
-a. [Add new title](https://github.com/tmglare/bibble/wiki/User-guide)
-b. [View/edit existing titles](https://github.com/tmglare/bibble/wiki/User-guide)
+<ol>
+  <li>[Customer Desk Operations](https://github.com/tmglare/bibble/wiki/Customer-Desk-Operations)</li>
+  <li>[Titles](https://github.com/tmglare/bibble/wiki/Titles)</li>
+  <li>[Add new title](https://github.com/tmglare/bibble/wiki/User-guide)</li>
+  <li>[View/edit existing titles](https://github.com/tmglare/bibble/wiki/User-guide)</li>
+</ol>
